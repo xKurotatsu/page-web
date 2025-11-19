@@ -5,16 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Network & Tech Services</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 </head>
 <body class="bg-gray-50 text-gray-800 font-sans">
+
   <!-- Navbar -->
   <header class="bg-gradient-to-r from-blue-600 to-blue-800 text-white shadow sticky top-0 z-50">
     <div class="container mx-auto flex justify-between items-center p-4">
       <h1 class="text-2xl font-bold tracking-wide">Network & Tech Services</h1>
-      <button class="md:hidden text-2xl" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
-        <i class="fas fa-bars"></i>
+
+      <!-- Mobile Menu Icon (Equals sign ≡) -->
+      <button class="md:hidden text-3xl font-bold"
+        onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
+        ≡
       </button>
+
+      <!-- Desktop Menu -->
       <nav class="hidden md:block">
         <ul class="flex space-x-6 text-lg">
           <li><a href="#home" class="hover:underline">Home</a></li>
@@ -23,6 +28,8 @@
         </ul>
       </nav>
     </div>
+
+    <!-- Mobile Menu Dropdown -->
     <nav id="mobileMenu" class="md:hidden hidden bg-blue-700 p-4">
       <ul class="space-y-4 text-lg">
         <li><a href="#home" class="block hover:underline">Home</a></li>
@@ -38,8 +45,9 @@
     <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 text-gray-700">
       Fast, reliable, and professional IT services for homes, shops, and businesses.
     </p>
-    <a href="https://m.me/yyyxyyz" target="_blank" class="inline-flex items-center bg-blue-700 hover:bg-blue-900 text-white px-8 py-3 rounded-full text-lg shadow-lg transition">
-      <i class="fab fa-facebook-messenger mr-3 text-xl"></i> Message Us
+    <a href="https://m.me/yyyxyyz" target="_blank"
+      class="inline-flex items-center bg-blue-700 hover:bg-blue-900 text-white px-8 py-3 rounded-full text-lg shadow-lg transition">
+      💬 Message Us
     </a>
   </section>
 
@@ -52,7 +60,7 @@
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
-      <!-- Card Template -->
+      <!-- Cards -->
       <div class="bg-white rounded-2xl p-6 shadow hover:shadow-xl transition border border-gray-200">
         <h3 class="text-xl font-semibold mb-3 text-blue-700">Network Infrastructure</h3>
         <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
@@ -114,23 +122,20 @@
     </div>
   </section>
 
-  <!-- Contact Section -->
+  <!-- Contact Section (Map Removed) -->
   <section id="contact" class="py-20 bg-blue-50 px-6">
     <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Contact Us</h2>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 container mx-auto">
-      <!-- Form -->
+    <div class="max-w-xl mx-auto">
+      <!-- Form Only -->
       <form class="bg-white p-8 rounded-2xl shadow space-y-5 border border-gray-200">
         <input type="text" placeholder="Your Name" class="w-full p-3 border rounded" />
         <input type="email" placeholder="you@example.com" class="w-full p-3 border rounded" />
         <textarea placeholder="Tell us your issue" rows="4" class="w-full p-3 border rounded"></textarea>
-        <button class="w-full bg-blue-700 text-white py-3 rounded-lg text-lg hover:bg-blue-900 transition">Send Message</button>
+        <button class="w-full bg-blue-700 text-white py-3 rounded-lg text-lg hover:bg-blue-900 transition">
+          Send Message
+        </button>
       </form>
-
-      <!-- Map -->
-      <div class="rounded-xl shadow overflow-hidden">
-        <iframe src="https://www.google.com/maps" class="w-full h-full min-h-[350px]"></iframe>
-      </div>
     </div>
   </section>
 
@@ -138,5 +143,6 @@
   <footer class="bg-blue-700 text-white py-5 text-center text-sm">
     © 2025 Network & Tech Services — All Rights Reserved.
   </footer>
+
 </body>
 </html>
